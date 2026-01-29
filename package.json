@@ -1,0 +1,23 @@
+{
+  "name": "chat-app-api",
+  "version": "1.0.0",
+  "description": "Backend API for random video chat application",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "echo 'No build step required for Cloudflare Workers'"
+  },
+  "keywords": [
+    "cloudflare",
+    "worker",
+    "api",
+    "chat"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}

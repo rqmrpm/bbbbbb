@@ -1,0 +1,29 @@
+name = "chat-app-api"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[env.production]
+name = "chat-app-api-prod"
+route = "api.example.com/*"
+zone_id = ""
+
+[[kv_namespaces]]
+binding = "USERS"
+id = ""
+preview_id = ""
+
+[[kv_namespaces]]
+binding = "MESSAGES"
+id = ""
+preview_id = ""
+
+[[kv_namespaces]]
+binding = "TRANSACTIONS"
+id = ""
+preview_id = ""
+
+[[kv_namespaces]]
+binding = "ADMIN_REQUESTS"
+id = ""
+preview_id = ""
