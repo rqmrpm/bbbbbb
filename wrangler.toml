@@ -1,29 +1,19 @@
-name = "chat-app-api"
+name = "bbbbbb"
 main = "src/index.js"
 compatibility_date = "2024-01-01"
-compatibility_flags = ["nodejs_compat"]
-
-[env.production]
-name = "chat-app-api-prod"
-route = "api.example.com/*"
-zone_id = ""
 
 [[kv_namespaces]]
 binding = "USERS"
-id = ""
-preview_id = ""
+id = "bf39198d4b1f46a1899fd6ec93235c25"
 
 [[kv_namespaces]]
 binding = "MESSAGES"
-id = ""
-preview_id = ""
+id = "e8a7d8a9cf6d47818439a1ef269eddcc"
 
 [[kv_namespaces]]
 binding = "TRANSACTIONS"
-id = ""
-preview_id = ""
+id = "5b737a5184f44bd1ac0615305356afb6"
 
 [[kv_namespaces]]
 binding = "ADMIN_REQUESTS"
-id = ""
-preview_id = ""
+id = "f1657da3474b4dc0bc7445c5e0c4182b"
